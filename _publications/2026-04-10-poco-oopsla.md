@@ -1,7 +1,7 @@
 ---
 title: 'Peeling Off the Cocoon: Unveiling Suppressed Golden Seeds for Mutational Greybox Fuzzing'
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/2026-04-10-poco-oopsla
 date: 2026-04-10
 venue: 'Proceedings of the ACM on Programming Languages (OOPSLA 2026)'
